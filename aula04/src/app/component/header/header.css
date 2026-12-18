@@ -1,0 +1,80 @@
+.localheader{
+
+    width: 100%;
+   min-height: 20vh;
+background: linear-gradient(135deg, #4963d6, #110124);
+display: flex;/*activa do container flex*/
+align-items: center;/*centraliza topo e fundo*/
+justify-content: space-evenly;
+
+
+
+
+}
+
+.localnav{
+
+display: flex;
+justify-content:space-between ;
+align-items: center;
+width: 95%;
+
+
+
+}
+
+.locallinks{
+
+display:flex ;
+}
+
+/** {} exemplo de como podemos setar o css na tag <a>*/
+.locallinks a {
+
+margin-right: 15px; /** coloca espaco para a direita da caixa*/
+color: #fff;
+text-decoration: none;
+
+
+}
+/**faz com que quando passar o rato, dispare uma funçao ou metodo*/
+.locallinks a:hover{
+
+color: #dbeafe;
+
+}
+
+@media(max-width:768px){
+
+
+    
+}
+
+/*config para dispositovos portateis*/
+@media(max-width : 768px) {
+.localheader{
+
+
+    padding: 0,10px;/*gera um espaco interior na caixa "0" superior / inferior e "10" e esquerda diterita*/
+
+}
+
+.localnav{
+
+flex-direction: column;
+gap:10px;
+
+}
+.locallinks{
+flex-direction: column;
+align-items: center;
+
+
+}
+.locallinks a {
+margin: 5px 0 ;/**espaco externo 5 espaco superior e inferior e o 0*/
+
+
+
+}
+}
