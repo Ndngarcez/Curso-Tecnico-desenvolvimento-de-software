@@ -1,0 +1,41 @@
+<p>array works!</p>
+<!-- interpoloçao {{isto e interpolaçao}} -->
+<p>Minha interpolacao: {{this.numero}}</p>
+<br>
+<!-- meu array de numeros -->
+<p>meu arry de numeros</p>
+
+@for(item of this.alunos; track $index){
+<!--tudo o que esta dentro dele reproduz na mesma quantidade -->
+<p>o valor do array de numero é:{{item}}</p>
+
+
+
+
+}
+<!--  forma errada sem o for -->
+<ul>
+    <li>{{this.numeros[0]}}</li>
+    <li>{{this.numeros[1]}}</li>
+    <li>{{this.numeros[2]}}</li>
+    <li>{{this.numeros[3]}}</li>
+    <li>{{this.numeros[4]}}</li>
+    <li>{{this.numeros[5]}}</li>
+    <li>{{this.numeros[6]}}</li>
+    <li>{{this.numeros[7]}}</li>
+    <li>{{this.numeros[8]}}</li>
+    <li>{{this.numeros[9]}}</li>
+</ul>
+
+<ol>
+
+@for (iteam of this.numeros; track $index){
+<li> minha lista ordenada :{{ iteam}}</li>
+}
+</ol>
+
+
+<!-- temos 1 objeto -->
+ <p> nosso objeto id {{this.lucas.id}}</p>
+ <p>nosso objeto nome:{{this.lucas.nome}}</p>
+ <p>o nosso objeto endereco:{{this.lucas.endereco}}</p>
